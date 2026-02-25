@@ -1,0 +1,9 @@
+<h2>Medicines List</h2>
+
+<ul>
+    {% for medicine in medicines %}
+        <li>{{ medicine.name }} - {{ medicine.brand }}</li>
+    {% endfor %}
+</ul>
+
+<p>Use API endpoints for create/update/delete.</p>

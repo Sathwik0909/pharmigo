@@ -29,7 +29,7 @@ def search_page(request):
         'medicines': medicines
     })
 
-def admin_crud_page(request):
+def get_list(request):
     medicines = Medicine.objects.all()
     return render(request, 'medicines/admin_crud.html', {
         'medicines': medicines

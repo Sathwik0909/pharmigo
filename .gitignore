@@ -1,2 +1,6 @@
 venv
 db.sqlite3
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
